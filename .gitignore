@@ -1,0 +1,43 @@
+# IDE
+
+.cursor
+.vscode
+.claude
+.idea
+
+# Python
+__pycache__
+venv/
+
+
+# Training dataa : 
+
+emails.jsonl
+training_data.jsonl
+dataset.jsonl
+corporate_emails.jsonl
+customer_service.jsonl
+legal_compliance.jsonl
+sales_marketing.jsonl
+technical_support.jsonl
+finance_accounting.jsonl
+sales.jsonl
+
+
+# Training Data Gen Scripts
+
+generate_training_data.py
+generate_corporate_emails.py
+generate_emails.py
+generate_dataset.py
+generate_corporate_batch2.py
+generate_customer_service.py
+generate_legal_compliance.py
+generate_mega_corporate_batch.py
+generate_mega_corporate_batch2.py
+generate_sales_marketing.py
+generate_technical_support.py
+generate_finance_accounting.py
+gen_sales.py
+gen_legal.py
+gen_tech.py
